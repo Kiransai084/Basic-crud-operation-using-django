@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<style>
+  
+  body {
+      background-image: url('https://c8.alamy.com/comp/KX38GH/indian-group-school-students-friends-arms-crossed-standing-together-KX38GH.jpg');
+      background-size: cover;
+      background-position: center; 
+      background-attachment: fixed; 
+      background-repeat: no-repeat; 
+  }
+  
+
+  .container {
+      background-color: rgba(255, 255, 255, 0.8); 
+      padding: 20px;
+      border-radius: 10px;
+  }
+</style>
+<!-- for stundent form -->
+<div class="container">
+    <div class="row">
+        <div class="col-sm-4">
+            <h2 class="text-center alert alert-info "> Add students </h2>
+            <form action="" method ="post" enctype="multipart/form-data">
+                 {% csrf_token %}
+                 {{ form.as_p }}
+                 <br>
+                <input type="submit" name="submit">
+
+            </form>
+        </div>
+        <!-- display the data -->
+        <div class="col-sm-8">
+            <h4 class="text-center alert alert-info">show student information </h4>
+      
+            <table class="table table-bordered table-striped" >
+                <thead class="table-dark">
+                  <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">name</th>
+                    <th scope="col">email</th>
+                    <th scope="col">password</th>
+                    <th scope="col">action</th>
+                  </tr>
+                </thead>
+                
+                {% for i in x %}
+                <tbody>
+             
+                  <tr>
+                    <td>{{forloop.counter}}</td>
+                    <td>{{i.name}}</td>
+                    <td>{{i.email}}</td>
+                    <td>{{i.password}}</td>
+                    <td>
+                      <a href="{% url 'Update' i.pk %}" class="btn btn-warning btn-sm">edit</a>
+                      <a href="{% url 'Delete' i.pk %}" class="btn btn-danger btn-sm">delete</a>
+                    </td>
+                  </tr>
+
+                </tbody>
+                {% endfor %}
+              </table>
+      
+        
+        
+        </div>
+    </div>
+  </div>
+
+
+
+{%endblock%}

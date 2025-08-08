@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIV Screening Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            border: 2px solid black;
+            width: 800px;
+        }
+        h1, h2 {
+            text-align: center;
+            text-transform: uppercase;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .input-field {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+            border: 1px solid #000;
+        }
+        .checkbox-group label {
+            display: block;
+            margin: 5px 0;
+        }
+        .signature {
+            margin-top: 30px;
+        }
+        .signature div {
+            display: inline-block;
+            width: 45%;
+        }
+    </style>
+</head>
+<body>
+    <h1>RVM Charitable Trust Hospital</h1>
+    <p><strong>Location:</strong> Laxmakkapally (Vill), Mulugu(M), Siddipet(D), Telangana 502279</p>
+    
+    <h2>Requisition for HIV Screening</h2>
+    <div class="section">
+        <label>Patient's Name: <input type="text" class="input-field"></label>
+        <label>Age: <input type="number" class="input-field" style="width: 80px;"></label>
+        <label>Sex: <input type="text" class="input-field" style="width: 80px;"></label>
+    </div>
+    
+    <div class="section">
+        <label>Residential Address: <input type="text" class="input-field"></label>
+        <label>Mobile No: <input type="text" class="input-field"></label>
+    </div>
+    
+    <div class="section">
+        <label>Sampling Date & Time: <input type="datetime-local" class="input-field"></label>
+        <label>Reason for screening: <input type="text" class="input-field"></label>
+    </div>
+    
+    <div class="section">
+        <p><strong>Concerned Risk:</strong></p>
+        <div class="checkbox-group">
+            <label><input type="checkbox"> Blood Transfusion</label>
+            <label><input type="checkbox"> Homosexual</label>
+            <label><input type="checkbox"> Drug Abuse</label>
+            <label><input type="checkbox"> Transplant</label>
+            <label><input type="checkbox"> Promiscuity</label>
+            <label><input type="checkbox"> Others</label>
+        </div>
+    </div>
+    
+    <div class="section">
+        <p><strong>Marital Status:</strong></p>
+        <label><input type="radio" name="marital"> Married</label>
+        <label><input type="radio" name="marital"> Unmarried</label>
+        <label><input type="radio" name="marital"> Divorced</label>
+        <label><input type="radio" name="marital"> Separated</label>
+        <label><input type="radio" name="marital"> Widow</label>
+    </div>
+    
+    <div class="section">
+        <p><strong>Females:</strong></p>
+        <label><input type="radio" name="female"> Pregnant</label>
+        <label><input type="radio" name="female"> Not Applicable</label>
+    </div>
+    
+    <div class="section">
+        <p><strong>Occupation:</strong></p>
+        <label><input type="radio" name="occupation"> Truck Driver</label>
+        <label><input type="radio" name="occupation"> Labour</label>
+        <label><input type="radio" name="occupation"> Farmer</label>
+        <label><input type="radio" name="occupation"> Housewife</label>
+        <label><input type="radio" name="occupation"> Others</label>
+    </div>
+    
+    <div class="section">
+        <h3>Consent</h3>
+        <p>This is to state that I have been counselled about the HIV test to be conducted on me and have been explained about the implications of the test results—positive, provisionally positive, negative or indeterminate. All the details pertaining to HIV, its transmission, testing procedure, its limitations and interpretations of results have been explained to me in a manner that I can understand. I know that I can deny consent and OPT out from this routine screening.</p>
+    </div>
+    
+    <div class="signature">
+        <div>
+            <p>Signature:</p>
+        </div>
+        <div>
+            <p>Thumb Impression / Signature of Patient:</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <label>Date: <input type="date" class="input-field"></label>
+        <label>Time: <input type="time" class="input-field"></label>
+    </div>
+</body>
+</html>
